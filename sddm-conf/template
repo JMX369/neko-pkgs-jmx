@@ -1,0 +1,13 @@
+# Template file for 'sddm-conf'
+pkgname=sddm-conf
+version=0.4.1
+revision=1
+build_style=cmake
+hostmakedepends="pkg-config cmake qtilitools qt6-base qt6-tools"
+depends="qt6-base sddm polkit"
+short_desc="Scripts/commands used in the Qtilities organization"
+maintainer="JMX369 <jesusmxyx@gmail.com>"
+license="BSD-3-Clause"
+homepage="https://github.com/qtilities/"
+distfiles="https://github.com/qtilities/sddm-conf/archive/refs/tags/${version}.tar.gz"
+checksum=0e2af01bcbc92bee3514e4452547bd399cbe2bd02f8a4f9101ea02a15d098627
