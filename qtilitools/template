@@ -11,4 +11,4 @@ maintainer="JMX369 <jesusmxyx@gmail.com>"
 license="BSD-3-Clause"
 homepage="https://github.com/qtilities/"
 distfiles="https://github.com/qtilities/qtilitools/archive/refs/tags/${version}.tar.gz"
-checksum=f9c0a195b2469d87d8c62a2e3e1ee5918638d0398149dabcc56e750d502eba37
+checksum=79aa0c5f2b742b38346b83234a4e26d7b4a633f1eba47c89a9ee9309d7ef2a8d
