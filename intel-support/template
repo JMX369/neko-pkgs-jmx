@@ -8,7 +8,6 @@ linux-firmware-intel
 libva-intel-driver-irql
 intel-media-driver
 intel-gmmlib
-intel-gmmlib-32bit
 intel-ucode
 mesa-dri
 mesa-dri-32bit
