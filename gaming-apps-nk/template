@@ -12,9 +12,14 @@ faugus-launcher
 steam
 MangoHud-32bit
 MangoHud
+vkBasalt
+vkBasalt-32bit
 wine
+wine-gecko
+wine-mono
 winetricks
-protontricks"
+protontricks
+antimicrox"
 short_desc="Neko Void Gaming Apps Meta Package"
 maintainer="JMX369 <jesusmxyx@gmail.com>"
 license="BSD-2-Clause" # Suppress xlint warning: vlicense
