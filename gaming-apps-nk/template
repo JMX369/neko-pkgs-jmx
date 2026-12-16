@@ -10,8 +10,8 @@ goverlay
 epic-games-launcher
 faugus-launcher
 steam
-lib32-mangohud
-mangohud
+MangoHud-32bit
+MangoHud
 xorg-fonts-misc"
 short_desc="Neko Void Gaming Apps Meta Package"
 maintainer="JMX369 <jesusmxyx@gmail.com>"
