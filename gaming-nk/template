@@ -4,26 +4,29 @@ version=1.0
 revision=1
 metapackage=yes
 depends="
+SDL2
+SDL2-32bit
 alsa-plugins
 alsa-plugins-32bit
-gtk+3-32bit
-libjpeg-turbo-32bit
-libjpeg-turbo
-libva-32bit
-libva
-libxslt
-ocl-icd-32bit
-mpg123
-libopenal
-protontricks
-winetricks
-wine
-Vulkan-Tools
-giflib
-glfw
-glfw-wayland
+dbus-libs-32bit
+gamemode
+gamescope
+gnutls
+gnutls-32bit
 gst-plugins-base1
-gamescope"
+gtk+3-32bit
+libgamemode-32bit
+libopenal
+libva
+libva-32bit
+mangohud
+mangohud-32bit
+nss-32bit
+protontricks
+vulkan-loader
+vulkan-loader-32bit
+wine
+winetricks"
 short_desc="Neko Void Gaming Meta Package"
 maintainer="JMX369 <jesusmxyx@gmail.com>"
 license="BSD-2-Clause" # Suppress xlint warning: vlicense
