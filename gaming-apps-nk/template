@@ -11,8 +11,7 @@ epic-games-launcher
 faugus-launcher
 steam
 MangoHud-32bit
-MangoHud
-xorg-fonts-misc"
+MangoHud"
 short_desc="Neko Void Gaming Apps Meta Package"
 maintainer="JMX369 <jesusmxyx@gmail.com>"
 license="BSD-2-Clause" # Suppress xlint warning: vlicense
