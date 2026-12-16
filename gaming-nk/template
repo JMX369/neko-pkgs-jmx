@@ -23,7 +23,6 @@ giflib
 glfw
 glfw-wayland
 gst-plugins-base1
-falcond
 gamescope"
 short_desc="Neko Void Gaming Meta Package"
 maintainer="JMX369 <jesusmxyx@gmail.com>"
