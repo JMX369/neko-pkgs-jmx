@@ -4,7 +4,8 @@ version=1.0
 revision=1
 metapackage=yes
 depends="
-intel-video-accel
+linux-firmware-intel
+libva-intel-driver-irql
 intel-media-driver
 intel-gmmlib
 intel-gmmlib-32bit
@@ -17,5 +18,5 @@ mesa-vulkan-intel
 mesa-vulkan-intel-32bit"
 short_desc="Neko Void Intel Support Meta Package"
 maintainer="JMX369 <jesusmxyx@gmail.com>"
-homepage="https://github.com/neko-pkgs-jmx"
+homepage="https://github.com/neko-void-linux"
 license="BSD-2-Clause" # Suppress xlint warning: vlicense
