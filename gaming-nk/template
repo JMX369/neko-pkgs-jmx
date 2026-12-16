@@ -18,20 +18,13 @@ libopenal
 protontricks
 winetricks
 wine
-vulkantools
+vulkan-tools
 giflib
 glfw
 glfw-wayland
 gst-plugins-base1
 falcond
-gamescope
-goverlay
-epic-games-launcher
-faugus-launcher
-steam
-lib32-mangohud
-mangohud
-xorg-fonts-misc"
+gamescope"
 short_desc="Neko Void Gaming Meta Package"
 maintainer="JMX369 <jesusmxyx@gmail.com>"
 license="BSD-2-Clause" # Suppress xlint warning: vlicense
