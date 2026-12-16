@@ -24,9 +24,7 @@ mangohud-32bit
 nss-32bit
 protontricks
 vulkan-loader
-vulkan-loader-32bit
-wine
-winetricks"
+vulkan-loader-32bit"
 short_desc="Neko Void Gaming Meta Package"
 maintainer="JMX369 <jesusmxyx@gmail.com>"
 license="BSD-2-Clause" # Suppress xlint warning: vlicense
