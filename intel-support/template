@@ -17,4 +17,5 @@ mesa-vulkan-intel
 mesa-vulkan-intel-32bit"
 short_desc="Neko Void Intel Support Meta Package"
 maintainer="JMX369 <jesusmxyx@gmail.com>"
+homepage="https://github.com/neko-pkgs-jmx"
 license="BSD-2-Clause" # Suppress xlint warning: vlicense
