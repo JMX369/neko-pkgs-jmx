@@ -13,7 +13,8 @@ steam
 MangoHud-32bit
 MangoHud
 wine
-winetricks"
+winetricks
+protontricks"
 short_desc="Neko Void Gaming Apps Meta Package"
 maintainer="JMX369 <jesusmxyx@gmail.com>"
 license="BSD-2-Clause" # Suppress xlint warning: vlicense
