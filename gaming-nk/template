@@ -1,0 +1,38 @@
+# Template file for 'gaming-nk'
+pkgname=gaming-nk
+version=1.0
+revision=1
+metapackage=yes
+depends="
+alsa-plugins
+alsa-plugins-32bit
+gtk+3-32bit
+libjpeg-turbo-32bit
+libjpeg-turbo
+libva-32bit
+libva
+libxslt
+ocl-icd-32bit
+mpg123
+libopenal
+protontricks
+winetricks
+wine
+vulkantools
+giflib
+glfw
+glfw-wayland
+gst-plugins-base1
+falcond
+gamescope
+goverlay
+epic-games-launcher
+faugus-launcher
+steam
+lib32-mangohud
+mangohud
+xorg-fonts-misc"
+short_desc="Neko Void Gaming Meta Package"
+maintainer="JMX369 <jesusmxyx@gmail.com>"
+license="BSD-2-Clause" # Suppress xlint warning: vlicense
+homepage="https://github.com/neko-void-linux"
