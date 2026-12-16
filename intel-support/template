@@ -1,0 +1,20 @@
+# Template file for 'intel-support'
+pkgname=intel-support
+version=1.0
+revision=1
+metapackage=yes
+depends="
+intel-video-accel
+intel-media-driver
+intel-gmmlib
+intel-gmmlib-32bit
+intel-ucode
+mesa-dri
+mesa-dri-32bit
+mesa-vaapi
+mesa-vaapi-32bit
+mesa-vulkan-intel
+mesa-vulkan-intel-32bit"
+short_desc="Neko Void Intel Support Meta Package"
+maintainer="JMX369 <jesusmxyx@gmail.com>"
+license="BSD-2-Clause" # Suppress xlint warning: vlicense
