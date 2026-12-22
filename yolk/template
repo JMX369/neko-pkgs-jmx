@@ -2,11 +2,16 @@
 pkgname=yolk
 version=1.3.0
 revision=1
-build_style=cargo
+archs="x86_64"
 short_desc="Painfree Templated Dotfile Management"
 maintainer="JMX369 <jesusmxyx@gmail.com>"
 license="MIT OR Apache-2.0"
 homepage="https://elkowar.github.io/yolk"
-changelog="https://raw.githubusercontent.com/elkowar/yolk/main/CHANGELOG.md"
-distfiles="https://github.com/elkowar/yolk/archive/refs/tags/v${version}.tar.gz"
+distfiles="https://github.com/elkowar/yolk/releases/download/v${version}/yolk_dots-x86_64-unknown-linux-gnu.tar.xz"
 checksum=e78bec5d1121e02fb6bb656ba20b3f5ac0df93cc9a1d8eb86cb466c3998e11f9
+noshlibprovides=yes
+
+do_install() {
+    vbin yolk_dots-x86_64-unknown-linux-gnu/yolk yolk
+    vlicense yolk_dots-x86_64-unknown-linux-gnu/LICENSE.md
+}
