@@ -3,6 +3,7 @@ pkgname=yolk
 version=1.3.0
 revision=1
 short_desc="Painfree Templated Dotfile Management"
+hostmakedepends="dash"
 maintainer="JMX369 <jesusmxyx@gmail.com>"
 license="GPL-2.0-or-later"
 homepage="https://lxqt-project.org"
